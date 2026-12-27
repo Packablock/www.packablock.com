@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  <defs>
+    <linearGradient id="zuneTeeth" x1="404" y1="428" x2="722" y2="845" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E4007C"/>
+      <stop offset="100%" stop-color="#FF5A1F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="#050507"/>
+  <line x1="140" y1="0" x2="1000" y2="520" stroke="#E4007C" stroke-opacity="0.14" stroke-width="4"/>
+  <polygon points="285,145 405,145 405,825 285,825" fill="#FFFFFF"/>
+  <polygon points="405,575 555,425 685,425 495,615 405,615" fill="url(#zuneTeeth)"/>
+  <polygon points="465,595 548,562 685,825 558,825 425,615" fill="url(#zuneTeeth)"/>
+  <circle cx="485.0" cy="625.0" r="294.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="6"/>
+</svg>
